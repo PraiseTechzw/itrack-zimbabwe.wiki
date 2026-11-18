@@ -13,6 +13,7 @@
 - [API](API)
 
 **Operations**
+- [Settings & alerts](Settings)
 - [Deployment](Deployment)
 - [Security](Security)
 - [Testing](Testing)

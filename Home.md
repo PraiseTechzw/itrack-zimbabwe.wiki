@@ -34,6 +34,7 @@ Full notes: [Releases](Releases) · [Changelog](Changelog).
 |---|---|
 | [Installation](Installation) | Requirements, `.env`, SQLite/MySQL, first run |
 | [Features](Features) | Every module and workflow, including v1.1.0 changes |
+| [Settings & alerts](Settings) | Application settings, reorder thresholds and low-stock alerts |
 | [Architecture](Architecture) | Request flow, MVC layout, core components |
 | [Database](Database) | Tables, migrations and the v1.1.0 upgrade path |
 | [API](API) | JSON endpoints and security notes |
